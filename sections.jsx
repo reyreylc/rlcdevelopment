@@ -295,7 +295,7 @@ function ExperienceSection({ density, motion }) {
 const EXPERTISE = [
   "Fundraising Infrastructure", "Major Gifts", "Monthly Sustainer Campaigns",
   "Board Development", "Executive Search", "Strategic Planning",
-  "Donor Stewardship", "Grant Strategy", "501(c)(3)/(c)(4) Coordination",
+  "Direct Marketing", "Grant Strategy", "501(c)(3)/(c)(4) Coordination",
   "Coalition Building", "Planned Giving", "Deficit Turnaround",
 ];
 
