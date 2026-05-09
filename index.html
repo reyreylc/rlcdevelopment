@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>RLC Development Solutions — Nonprofit Fundraising · Strategy · Capacity</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="RLC Development Solutions is the consultancy of Rey López-Calderón, J.D. — 25+ years building nonprofits, reversing deficits, and growing revenue for civic, democracy, and advocacy organizations. Fully bilingual (English & Spanish)." />
+  <meta name="theme-color" content="#0c1624" />
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rlcdevelopment.com/" />
+  <meta property="og:title" content="RLC Development Solutions — Grow the budget. Advance the mission." />
+  <meta property="og:description" content="25+ years building nonprofits. Reversing deficits. Growing revenue. Fundraising and strategy counsel from Rey López-Calderón, J.D." />
+  <meta property="og:image" content="https://rlcdevelopment.com/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="RLC Development Solutions" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RLC Development Solutions — Grow the budget. Advance the mission." />
+  <meta name="twitter:description" content="25+ years building nonprofits. Reversing deficits. Growing revenue." />
+  <meta name="twitter:image" content="https://rlcdevelopment.com/assets/og-image.png" />
+
+  <link rel="canonical" href="https://rlcdevelopment.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png" />
+  <link rel="apple-touch-icon" href="assets/favicon-64.png" />
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9D4QHZ31N3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-9D4QHZ31N3');
+  </script>
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "RLC Development Solutions",
+    "description": "Nonprofit fundraising and strategy consulting. 25+ years specializing in civic, democracy, and advocacy organizations. Fully bilingual (English & Spanish).",
+    "url": "https://rlcdevelopment.com",
+    "telephone": "+1-619-786-4838",
+    "email": "rey@rlcdevelopment.com",
+    "areaServed": "United States",
+    "founder": {
+      "@type": "Person",
+      "name": "Rey López-Calderón",
+      "honorificSuffix": "J.D.",
+      "alumniOf": "University of Chicago Law School"
+    }
+  }
+  </script>
+
+  <style>
+    *,*:before,*:after{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:#0c1624;font-family:'Outfit',-apple-system,'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;color:#0c1624}
+    a{color:inherit}
+    html{scroll-behavior:smooth}
+    ::selection{background:#0099ff;color:#fff}
+    body{overflow-x:hidden}
+
+    /* Loading splash — shown until React renders */
+    .rlc-splash{position:fixed;inset:0;background:#0c1624;display:flex;align-items:center;justify-content:center;z-index:9999;transition:opacity 400ms ease}
+    .rlc-splash.gone{opacity:0;pointer-events:none}
+    .rlc-splash-mark{width:64px;height:64px;animation:rlcPulse 1.4s ease-in-out infinite}
+    @keyframes rlcPulse{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:1;transform:scale(1.05)}}
+
+    /* Mobile responsive (≤760px) — same overrides as design version */
+    @media (max-width: 760px) {
+      #about > div,
+      #services > div > div:first-child,
+      #expertise > div > div,
+      #experience article,
+      #contact > div:last-child,
+      #bilingual > div > div,
+      #hero > div > div,
+      #hero > div {
+        grid-template-columns: 1fr !important;
+        gap: 32px !important;
+      }
+      #hero, #about, #services, #experience, #expertise, #impact, #contact, #bilingual {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      #about > div,
+      #services > div,
+      #experience > div,
+      #expertise > div,
+      #impact > div,
+      #contact > div,
+      #bilingual > div,
+      #hero > div {
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+        max-width: 100% !important;
+      }
+      section { padding-top: 72px !important; padding-bottom: 72px !important; }
+      #hero { min-height: auto !important; padding-top: 96px !important; padding-bottom: 64px !important; }
+      #hero h1 { font-size: 38px !important; line-height: 1.08 !important; }
+      #hero p { font-size: 17px !important; }
+      #hero a[href="#contact"], #hero a[href="#experience"] {
+        display: flex !important;
+        width: 100% !important;
+        justify-content: center !important;
+        text-align: center !important;
+      }
+      #hero > div > div:first-child > div:last-child {
+        flex-direction: column !important;
+        gap: 12px !important;
+      }
+      .rlc-eyebrow-stack { display: flex !important; flex-direction: column !important; align-items: flex-start !important; line-height: 1.6 !important; }
+      .rlc-eyebrow-sep { display: none !important; }
+      #hero img[alt=""] { display: none !important; }
+      #hero { position: relative; }
+      #hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("assets/budget-hero.png");
+        background-size: cover;
+        background-position: 30% center;
+        opacity: 0.18;
+        filter: saturate(0.5) brightness(1.05);
+        z-index: 0;
+        pointer-events: none;
+      }
+      #hero > div { position: relative; z-index: 1; }
+      #hero > div[style*="position: absolute"] { display: none !important; }
+      header nav, header > div > nav { display: none !important; }
+      header { padding-left: 16px !important; padding-right: 16px !important; }
+      header > div, header > div > div { padding-left: 0 !important; padding-right: 0 !important; }
+      h2 { font-size: 36px !important; line-height: 1.05 !important; }
+      h1 { font-size: 40px !important; line-height: 1.08 !important; }
+      #services > div > div:nth-child(2) { grid-template-columns: 1fr !important; }
+      #services .rlc-svc { padding: 28px 24px !important; }
+      #expertise > div > div > div:last-child { grid-template-columns: 1fr !important; }
+      #impact > div > div:last-child { grid-template-columns: 1fr 1fr !important; gap: 16px !important; }
+      #impact > div > div:last-child > * { padding: 24px 16px !important; }
+      #experience article {
+        grid-template-columns: 1fr !important;
+        gap: 16px !important;
+        padding: 28px 0 !important;
+      }
+      #experience article > div:last-child { text-align: left !important; }
+      #experience article > div:last-child > div:first-child { font-size: 44px !important; }
+      #bilingual h2 { font-size: 32px !important; }
+      #contact form { width: 100% !important; }
+      #contact button[type="submit"] { width: 100% !important; }
+      footer > div { flex-direction: column !important; align-items: flex-start !important; gap: 16px !important; padding-left: 24px !important; padding-right: 24px !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="rlc-splash" id="rlc-splash">
+    <img src="assets/mark-white.png" alt="RLC Development Solutions" class="rlc-splash-mark" />
+  </div>
+  <div id="root"></div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin="anonymous"></script>
+
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+  <script type="text/babel" src="logo.jsx"></script>
+  <script type="text/babel" src="sections.jsx"></script>
+  <script type="text/babel" src="bilingual.jsx"></script>
+  <script type="text/babel" src="heroes.jsx"></script>
+  <script type="text/babel" src="app.jsx"></script>
+
+  <script type="text/babel">
+    const { createRoot } = ReactDOM;
+    function Root() {
+      // Production: single-page A2 hero (centered + right-bleed watermark)
+      return <RLCSite heroOverride="centered" budgetTreatmentOverride="rightBleed" hideTweaks />;
+    }
+    createRoot(document.getElementById("root")).render(<Root />);
+    // Hide splash after first paint
+    requestAnimationFrame(() => {
+      setTimeout(() => {
+        const s = document.getElementById('rlc-splash');
+        if (s) { s.classList.add('gone'); setTimeout(() => s.remove(), 500); }
+      }, 200);
+    });
+  </script>
+</body>
+</html>
