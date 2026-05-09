@@ -112,7 +112,7 @@ function AboutSection({ density, motion }) {
           <div style={{ display: "flex", gap: 32, paddingTop: 24, borderTop: "1px solid #e8eef4" }}>
             <div>
               <div style={{ fontFamily: "Outfit, sans-serif", fontWeight: 700, fontSize: 14, color: "#0c1624", letterSpacing: "0.05em" }}>EDUCATION</div>
-              <div style={{ fontFamily: "Outfit, sans-serif", fontSize: 15, color: "#5A6E82", marginTop: 4 }}>J.D., University of Chicago Law School</div>
+              <div style={{ fontFamily: "Outfit, sans-serif", fontSize: 15, color: "#5A6E82", marginTop: 4 }}>A.B., J.D., University of Chicago, DePaul College of Law</div>
             </div>
             <div>
               <div style={{ fontFamily: "Outfit, sans-serif", fontWeight: 700, fontSize: 14, color: "#0c1624", letterSpacing: "0.05em" }}>BASED IN</div>
